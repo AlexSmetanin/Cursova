@@ -1,0 +1,48 @@
+/*body {*/
+/*    font-family: 'Calibri', sans-serif;*/
+/*}*/
+
+/*.head {*/
+/*    display: flex;*/
+/*    align-items: center;*/
+/*    justify-content: center;*/
+/*    flex-direction: row;*/
+/*    padding: 5px;*/
+/*}*/
+/*.head div {*/
+/*    display: flex;*/
+/*    flex: 1;*/
+/*    margin: 10px 10px;*/
+/*    justify-content: center;*/
+/*    background: gray;*/
+/*}*/
+
+/*.categories {*/
+/*    display: flex;*/
+/*    flex-direction: row;*/
+/*    align-items: center;*/
+/*    margin: 5px;*/
+/*}*/
+
+/*.categories div {*/
+/*    display: flex;*/
+/*    flex: 1;*/
+/*    justify-content: center;*/
+/*    background: gray;*/
+/*}*/
+
+.noPage {
+    margin: 100px;
+    text-align: center;
+    font-size: xx-large;
+}
+
+.end {
+    text-align: center;
+    width: 100%;
+}
+
+.price{
+    font-weight: bold;
+    font-size: larger;
+}

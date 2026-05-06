@@ -1,0 +1,109 @@
+/*.head {*/
+/*    display: flex;*/
+/*    align-items: center;*/
+/*    justify-content: center;*/
+/*    flex-direction: row;*/
+/*    padding: 5px;*/
+/*}*/
+/*.head div {*/
+/*    display: flex;*/
+/*    flex: 1;*/
+/*    margin: 10px 10px;*/
+/*    justify-content: center;*/
+/*    background: gray;*/
+/*}*/
+
+/*.categories {*/
+/*    display: flex;*/
+/*    flex-direction: row;*/
+/*    align-items: center;*/
+/*    margin: 5px;*/
+/*}*/
+
+/*.categories div {*/
+/*    display: flex;*/
+/*    flex: 1;*/
+/*    justify-content: center;*/
+/*    background: gray;*/
+/*}*/
+
+.item {
+    display: flex;
+    height: auto;
+    width: auto;
+    justify-content: center;
+    padding: 10px;
+    grid-gap: 10px;
+}
+
+.itembox {
+    display: flex;
+    /*width: 50%;*/
+    max-width: 65%;
+}
+
+.slideshow {
+    position: relative;
+    margin: 10px;
+}
+
+.slide img {
+    min-width: 500px;
+    max-width: 55vh;
+    min-height: 500px;
+    max-height: 55vh;
+}
+
+.prev, .next {
+    background-color: rgba(0, 0, 0, 0.3);
+    cursor: pointer;
+    position: absolute;
+    top: 50%;
+    padding: 16px;
+    margin-top: -22px;
+    color: white;
+    font-weight: bold;
+    font-size: 18px;
+    transition: 0.6s ease;
+    border-radius: 0 3px 3px 0;
+    user-select: none;
+}
+
+.prev:hover, .next:hover {
+    background-color: rgba(0, 0, 0, 0.8);
+}
+
+.next {
+    right: 0;
+    border-radius: 3px 0 0 3px;
+}
+
+.fade {
+    animation-name: fade;
+    animation-duration: 1s;
+}
+
+@keyframes fade {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+.info div{
+
+    margin: 10px 0;
+
+}
+
+.buy {
+    width: 150px;
+    justify-self: flex-start;
+    background-color: #CAD400;
+    padding: 10px 50px;
+    text-align: center;
+    border-radius: 30px;
+}
+
